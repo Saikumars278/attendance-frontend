@@ -1,0 +1,316 @@
+.leave-history-page {
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  color: #f8fafc;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.22), transparent 28%),
+    radial-gradient(circle at 88% 16%, rgba(37, 99, 235, 0.3), transparent 34%),
+    radial-gradient(circle at 50% 100%, rgba(20, 184, 166, 0.16), transparent 38%),
+    linear-gradient(135deg, #020617 0%, #0b1224 44%, #1e3a8a 100%);
+}
+
+.leave-history-container {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.leave-history-panel {
+  overflow: hidden;
+  border-radius: 26px;
+  background:
+    linear-gradient(145deg, rgba(15, 23, 42, 0.94), rgba(30, 41, 59, 0.9)),
+    radial-gradient(circle at top right, rgba(56, 189, 248, 0.18), transparent 42%);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  box-shadow:
+    0 28px 80px rgba(2, 6, 23, 0.46),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+}
+
+.leave-history-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.leave-history-title {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.leave-history-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 18px;
+  color: #bfdbfe;
+  background: rgba(96, 165, 250, 0.14);
+  border: 1px solid rgba(147, 197, 253, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.leave-history-title span {
+  display: inline-flex;
+  margin-bottom: 0.25rem;
+  color: #93c5fd;
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.leave-history-title h4 {
+  margin: 0;
+  color: #ffffff;
+  font-weight: 900;
+}
+
+.leave-history-title p {
+  margin: 0.2rem 0 0;
+  color: #94a3b8;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.leave-history-table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  color: #e2e8f0;
+}
+
+.leave-history-table th {
+  padding: 1rem 1.25rem;
+  background: rgba(15, 23, 42, 0.62);
+  color: #94a3b8;
+  border: 0;
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.leave-history-table td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+  color: #cbd5e1;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.leave-history-table tbody tr:hover td {
+  background: rgba(59, 130, 246, 0.08);
+}
+
+.leave-type-text {
+  color: #ffffff;
+  font-weight: 900;
+}
+
+.lop-text {
+  margin-top: 0.2rem;
+  color: #fcd34d;
+  font-size: 0.75rem;
+  font-weight: 900;
+}
+
+.date-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: #cbd5e1;
+}
+
+.reason-cell {
+  max-width: 260px;
+  display: block;
+  color: #94a3b8;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.leave-status {
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.48rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 900;
+}
+
+.status-approved {
+  color: #6ee7b7;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.28);
+}
+
+.status-rejected {
+  color: #fca5a5;
+  background: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(239, 68, 68, 0.28);
+}
+
+.status-pending {
+  color: #fcd34d;
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(245, 158, 11, 0.28);
+}
+
+.leave-history-empty {
+  padding: 4rem 1rem;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.leave-history-empty svg {
+  margin-bottom: 1rem;
+  opacity: 0.35;
+}
+
+.leave-history-empty p {
+  margin: 0;
+  font-weight: 800;
+}
+
+.leave-history-mobile-list {
+  padding: 1rem;
+}
+
+.leave-history-mobile-card {
+  overflow: hidden;
+  margin-bottom: 1rem;
+  border-radius: 22px;
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  box-shadow: 0 18px 42px rgba(2, 6, 23, 0.28);
+}
+
+.leave-history-mobile-body {
+  padding: 1rem;
+}
+
+.leave-history-mobile-top {
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.leave-history-mobile-top h6 {
+  margin: 0;
+  color: #ffffff;
+  font-weight: 900;
+}
+
+.leave-history-mobile-top h6 span {
+  color: #fcd34d;
+  font-size: 0.75rem;
+}
+
+.leave-history-date-box {
+  margin-bottom: 1rem;
+  padding: 0.85rem;
+  border-radius: 16px;
+  background: rgba(2, 6, 23, 0.28);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.leave-history-date-box div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.leave-history-date-box div + div {
+  margin-top: 0.65rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.leave-history-date-box span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #94a3b8;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.leave-history-date-box strong {
+  color: #e2e8f0;
+  font-size: 0.82rem;
+}
+
+.mobile-reason-box span {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #94a3b8;
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.mobile-reason-box p {
+  margin: 0;
+  padding: 0.85rem;
+  border-radius: 16px;
+  color: #cbd5e1;
+  background: rgba(2, 6, 23, 0.28);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  font-size: 0.84rem;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.leave-history-pulse {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.1) 25%,
+    rgba(255, 255, 255, 0.26) 50%,
+    rgba(255, 255, 255, 0.1) 75%
+  );
+  background-size: 200% 100%;
+  animation: leaveHistoryPulse 1.5s infinite ease-in-out;
+}
+
+@keyframes leaveHistoryPulse {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .leave-history-container {
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+  }
+
+  .leave-history-panel {
+    border-radius: 24px;
+  }
+
+  .leave-history-header {
+    padding: 1rem;
+  }
+
+  .leave-history-title {
+    align-items: flex-start;
+  }
+
+  .leave-history-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 16px;
+  }
+}
